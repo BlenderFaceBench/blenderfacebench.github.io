@@ -36,3 +36,13 @@
 .citation{min-width:0}.citation-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.citation h3{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin:0}.copy-bibtex{display:inline-flex;align-items:center;gap:6px;border:1px solid #d9dced;background:#fff;color:#5b6176;border-radius:7px;padding:6px 10px;font-size:11px;font-weight:600;line-height:1;box-shadow:0 1px 3px rgba(36,42,59,.04);transition:background .18s,border-color .18s,color .18s,transform .18s}.copy-bibtex svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.copy-bibtex:hover{background:#f5f6fb;border-color:#c9cde0;color:var(--blue)}.copy-bibtex:active{transform:translateY(1px)}.copy-bibtex.is-copied{background:#eef3ff;border-color:#c5cdf5;color:#4651c0}.citation pre{margin:0;padding:18px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow-x:auto;font-size:12.5px;line-height:1.75;color:#505769;box-shadow:0 4px 16px rgba(36,42,59,.04)}.citation code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
 
 .demo-rotation{min-width:0}.demo-rotation img{width:100%;height:auto;border-radius:7px;border:1px solid #ffffff25}.demo-rotation figcaption{font-size:10px;text-align:center;color:#e5e6f4;margin-top:9px}
+
+/* Hero summary alongside the 1x3 rotation preview. */
+.hero-demo{grid-template-columns:1.08fr 1.5fr;padding:24px 28px;column-gap:30px}
+.demo-copy p{font-size:13px;line-height:1.68;color:#e4e6fb;margin-top:10px;max-width:none}
+.demo-copy p+p{margin-top:11px}
+.demo-copy strong{color:#fff;font-weight:650}
+.demo-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:14px}
+.demo-links a{margin-top:0;font-size:12px;font-weight:550;color:#e5e8ff}
+@media(max-width:1000px){.hero-demo{grid-template-columns:1.1fr 1.35fr;padding:22px;column-gap:22px}.demo-copy p{font-size:12.5px}}
+@media(max-width:760px){.hero-demo{grid-template-columns:1fr;padding:20px 18px;gap:18px}.demo-copy{text-align:left}.demo-copy p{margin:10px 0 0;max-width:none;font-size:12.5px;line-height:1.68}.demo-copy p+p{margin-top:10px}.demo-links{margin-top:12px}.demo-copy a{display:inline-block}}
